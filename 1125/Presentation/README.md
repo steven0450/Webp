@@ -1,3 +1,3 @@
 # 발표자료
 ## 레포
-[http](https://github.com/steven0450/ZeroSplit/)
+[바로가기](https://github.com/steven0450/ZeroSplit/)
